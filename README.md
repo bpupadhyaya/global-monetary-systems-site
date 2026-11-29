@@ -64,7 +64,7 @@ materially (check the app repo's `CLAUDE.md` status line and `release-ops/global
 
 ## Store links
 
-Android went **live on Google Play 2026-10-06** (https://play.google.com/store/apps/details?id=com.equalinformation.globalmonetarysystems.app); the home page's Play badge links to it and the support notice says so. iOS is still in review (4.3 rejection answered 2026-10-05), so the App Store badge stays non-clickable and greyed. When iOS goes live, wire that badge to the store URL, drop the grey inline style, and update the note and `support/index.html`.
+Android went **live on Google Play 2026-10-06** (https://play.google.com/store/apps/details?id=com.equalinformation.globalmonetarysystems.app); the home page's Play badge links to it and the support notice says so. iOS is live on the App Store (https://apps.apple.com/us/app/globalmonetarysystems/id6812950698, version 1.0 READY_FOR_SALE; 1.0.1 in review as of 2026-11-29); the home page badge and `support/index.html` link to it.
 
 ## Related
 
