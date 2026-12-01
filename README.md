@@ -19,7 +19,6 @@ only covers the site's own structure and deploy mechanics.
 | `disclaimer/` | "Explains, never advises" — not financial/legal/investment advice |
 | `support/` | Contact + FAQ + live store-status notice |
 | `assets/css/style.css` | Palette and type copied literally from `nutrisize-health-site`: clinical blue + green, self-hosted Inter (`assets/fonts/`) |
-| `assets/img/screens/` | Real submission screenshots, copied from `release-ops/global-monetary-systems/store-assets/screenshots-ios-phone/` |
 | `assets/data/*.json` | Generated data (glossary, live-series snapshot) — see "Keeping content in sync" below |
 | `scripts/` | The two sync scripts that regenerate `assets/data/*.json` from the app repo |
 
